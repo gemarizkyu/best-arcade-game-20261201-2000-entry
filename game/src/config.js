@@ -41,8 +41,8 @@ export const MOTH = {
 export const SCORING = {
   nectar: 10,
   goldenNectar: 50,
-  comboStep: 5,
-  comboWindow: 2.2,
+  comboStep: 5, // every 5 chained pickups add +1x to the multiplier
+  comboWindow: 2.2, // seconds to keep the chain alive between pickups
   waveClearBonus: 100,
   nearMiss: 15,
 };

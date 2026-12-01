@@ -271,7 +271,8 @@ export function createRenderer(canvas) {
     ctx.font = '15px system-ui, sans-serif';
     ctx.fillStyle = PALETTE.hudDim;
     ctx.fillText(`BEST  ${String(Math.max(w.best, w.score)).padStart(6, '0')}`, ARENA.width / 2, 62);
-    // Lives, top left, as glowing hearts.
+    // Lives, top left, as glowing hearts. Empty slots stay as faint outlines
+    // so the player always sees the full 5-heart scale.
     ctx.textAlign = 'left';
     ctx.font = 'bold 16px system-ui, sans-serif';
     ctx.fillStyle = PALETTE.hudDim;

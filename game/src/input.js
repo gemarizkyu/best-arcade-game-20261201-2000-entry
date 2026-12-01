@@ -63,6 +63,7 @@ export function createInput(canvas) {
   canvas.addEventListener('click', () => { state.anyKeyPressed = true; });
 
   // Edge-triggered flags are consumed once per frame by the game loop.
+  // Holding a key never re-fires them: dash, pause and restart are single taps.
   state.consumeDash = () => {
     const v = state.dashPressed;
     state.dashPressed = false;

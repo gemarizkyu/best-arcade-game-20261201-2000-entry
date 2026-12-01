@@ -39,6 +39,7 @@ export function createAudio() {
     unlock() { ensure(); },
     toggleMute() { muted = !muted; return muted; },
     collect(combo) {
+      // The pitch climbs with the combo, so a long chain sounds like one.
       const base = 520 + Math.min(combo, 12) * 45;
       tone(base, base * 1.6, 0.14, 'sine', 0.14);
       tone(base * 2, base * 2.4, 0.1, 'triangle', 0.05);

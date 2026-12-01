@@ -14,6 +14,7 @@ export function makeRng(seed) {
 }
 
 export function range(rng, min, max) {
+  // Inclusive of min, exclusive of max — the same convention everywhere.
   return min + rng() * (max - min);
 }
 

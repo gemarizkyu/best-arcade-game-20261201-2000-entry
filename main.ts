@@ -32,6 +32,8 @@ try {
   writeFileSync(join(out, 'dossier.json'), buildDossier(out, caps));
   console.log('dossier.json written to', out);
 } catch (err) {
+  // buildDossier throws DossierError on the first cap it meets; anything else
+  // is a real bug, so let it surface with its stack instead of hiding it.
   if (err instanceof DossierError) {
     console.error(`main.ts: no dossier.json written: ${err.message}`);
     process.exitCode = 1;

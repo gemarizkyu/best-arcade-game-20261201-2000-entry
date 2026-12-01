@@ -13,6 +13,7 @@ export function readShotParams() {
 }
 
 export function stageShot(worldApi, shot) {
+  // Returns false when no shot was asked for, so live play starts at title.
   if (!shot) return false;
   worldApi.applyShot(shot);
   return true;

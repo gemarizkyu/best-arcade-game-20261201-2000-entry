@@ -49,6 +49,9 @@ Deterministic states via query string, same seed every time:
 - `?shot=wave&seed=20261201` — wave 4, combo ×2
 - `?shot=end&seed=20261201` — game over with the final score
 
+The four screenshots in `screenshots/` were taken from exactly these states,
+so anyone can reproduce them byte-for-byte from the same seed.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
