@@ -1,8 +1,8 @@
-# Glowmoth Garden
+[![make.fun bounty](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/gemarizkyu/best-arcade-game-20261201-2000-entry/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/gemarizkyu/best-arcade-game-20261201-2000-entry/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best%20arcade%20game-7df9d4)](https://make.fun/bounty/best-arcade-game-20261201-2000)
-[![Node 22](https://img.shields.io/badge/Node-22.18%2B-339933)](https://nodejs.org)
+# Glowmoth Garden
 
 An original arcade game for the [make.fun best arcade game bounty](https://make.fun/bounty/best-arcade-game-20261201-2000).
 
@@ -19,6 +19,7 @@ a hundred rounds to master.
 - **Scoring** — nectar +10, golden nectar +50, near miss +15, wave-clear bonus
   +100 × wave. Consecutive pickups build a combo multiplier (up to +1× per 5).
 - **Lives** — 3 hearts; a bat costs one and grants brief invulnerability.
+  Golden nectar appears rarely — grab it before it fades.
 
 ## Play it
 
@@ -52,6 +53,17 @@ Deterministic states via query string, same seed every time:
 The four screenshots in `screenshots/` were taken from exactly these states,
 so anyone can reproduce them byte-for-byte from the same seed.
 
+## Reproducibility
+
+The hand-in is deterministic: run the program twice and `/output` is
+byte-identical both times.
+
+```sh
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+```
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+<sub>Entered on [make.fun](https://make.fun/r/yyra59b6)</sub>
